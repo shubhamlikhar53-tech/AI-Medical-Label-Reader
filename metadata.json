@@ -1,0 +1,6 @@
+{
+  "name": "AI Medical Label Reader",
+  "description": "Web application for extracting printed medicine label information using image processing, OCR, and structured PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
